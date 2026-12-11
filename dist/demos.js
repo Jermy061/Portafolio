@@ -1,7 +1,26 @@
 // Completa cada ficha cuando tengas una demo pública y aislada de producción.
 // No incluyas contraseñas reales, secretos ni datos personales.
 window.PORTFOLIO_DEMOS = {
-  sigetram: { url: '', image: '', video: '', instructions: { es: '', en: '' } },
+  sigetram: {
+    url: 'https://tramite-documentario-demo-jscs.vercel.app',
+    image: 'assets/demos/tramite-poster.jpg',
+    video: 'assets/demos/tramite-demo.webm',
+    chapters: [
+      { t: 0, group: 'public', title: { es: 'Portal ciudadano', en: 'Citizen portal', pt: 'Portal do cidadão', fr: 'Portail citoyen', de: 'Bürgerportal' }, caption: { es: 'La web pública de la municipalidad: servicios y cómo funciona', en: 'The municipality’s public website: services and how it works', pt: 'O site público da prefeitura: serviços e como funciona', fr: 'Le site public de la mairie : services et fonctionnement', de: 'Die öffentliche Website der Gemeinde: Leistungen und Ablauf' } },
+      { t: 10.1, group: 'public', title: { es: 'Acceso por rol', en: 'Role-based access', pt: 'Acesso por perfil', fr: 'Accès par rôle', de: 'Zugang nach Rolle' }, caption: { es: 'Acceso con un clic para cada perfil de la demo', en: 'One-click access for each demo profile', pt: 'Acesso com um clique para cada perfil da demo', fr: 'Accès en un clic pour chaque profil de la démo', de: 'Ein-Klick-Zugang für jedes Demo-Profil' } },
+      { t: 14.3, group: 'public', title: { es: 'Nuevo trámite', en: 'New request', pt: 'Novo processo', fr: 'Nouvelle démarche', de: 'Neuer Antrag' }, caption: { es: 'El ciudadano registra su trámite en línea en tres pasos', en: 'The citizen files a request online in three steps', pt: 'O cidadão registra o processo online em três etapas', fr: 'Le citoyen dépose sa démarche en ligne en trois étapes', de: 'Bürger reichen ihren Antrag online in drei Schritten ein' } },
+      { t: 20.9, group: 'panel', title: { es: 'Bandeja de entrada', en: 'Inbox', pt: 'Caixa de entrada', fr: 'Boîte de réception', de: 'Posteingang' }, caption: { es: 'Alertas de plazos y derivación de expedientes a las áreas', en: 'Deadline alerts and routing of files to departments', pt: 'Alertas de prazos e encaminhamento de processos às áreas', fr: 'Alertes d’échéance et transmission des dossiers aux services', de: 'Fristwarnungen und Weiterleitung der Akten an die Abteilungen' } },
+      { t: 29.6, group: 'panel', title: { es: 'Expedientes', en: 'Case files', pt: 'Processos', fr: 'Dossiers', de: 'Akten' }, caption: { es: 'Todos los expedientes con estado, ubicación y plazo', en: 'All case files with status, location and deadline', pt: 'Todos os processos com status, localização e prazo', fr: 'Tous les dossiers avec statut, emplacement et délai', de: 'Alle Akten mit Status, Standort und Frist' } },
+      { t: 34.5, group: 'panel', title: { es: 'Trazabilidad', en: 'Traceability', pt: 'Rastreabilidade', fr: 'Traçabilité', de: 'Nachverfolgbarkeit' }, caption: { es: 'Ficha del expediente con su historial completo', en: 'Case file detail with its full history', pt: 'Ficha do processo com o histórico completo', fr: 'Fiche du dossier avec tout son historique', de: 'Aktendetail mit vollständigem Verlauf' } },
+      { t: 42, group: 'panel', title: { es: 'Indicadores', en: 'Indicators', pt: 'Indicadores', fr: 'Indicateurs', de: 'Kennzahlen' }, caption: { es: 'Tablero de supervisión: estados, plazos y demanda por área', en: 'Supervision dashboard: statuses, deadlines and demand by department', pt: 'Painel de supervisão: status, prazos e demanda por área', fr: 'Tableau de supervision : statuts, délais et demande par service', de: 'Aufsichts-Dashboard: Status, Fristen und Nachfrage je Abteilung' } },
+      { t: 52.8, group: 'panel', title: { es: 'Usuarios y roles', en: 'Users and roles', pt: 'Usuários e perfis', fr: 'Utilisateurs et rôles', de: 'Benutzer und Rollen' }, caption: { es: 'Administración de cuentas, roles y áreas', en: 'Management of accounts, roles and departments', pt: 'Administração de contas, perfis e áreas', fr: 'Gestion des comptes, rôles et services', de: 'Verwaltung von Konten, Rollen und Abteilungen' } },
+      { t: 57.6, group: 'panel', title: { es: 'Auditoría', en: 'Audit log', pt: 'Auditoria', fr: 'Audit', de: 'Audit-Protokoll' }, caption: { es: 'Registro de auditoría de cada operación del sistema', en: 'Audit log of every operation in the system', pt: 'Registro de auditoria de cada operação do sistema', fr: 'Journal d’audit de chaque opération du système', de: 'Audit-Protokoll jeder Systemoperation' } }
+    ],
+    instructions: {
+      es: 'Entra a /iniciar-sesion y elige un perfil con un clic: Ciudadano, Mesa de partes, Secretaría General, Responsable de área, Supervisión o Administrador. Registra un trámite, derívalo a un área, cambia su estado y revisa los indicadores y la auditoría. Los datos son ficticios y se reinician cada hora.',
+      en: 'Go to /iniciar-sesion and pick a profile with one click: Citizen, Front desk, General Secretariat, Department head, Supervision or Administrator. File a request, route it to a department, change its status and check the indicators and the audit log. All data is fictitious and resets every hour.'
+    }
+  },
   transporte: {
     url: 'https://transporte-jscs.vercel.app',
     image: 'assets/demos/transporte-poster.jpg',

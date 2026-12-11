@@ -185,10 +185,10 @@ window.PORTFOLIO_DATA = {
   projects: [
     {
       id: "sigetram",
-      name: "SIGETRAM Bagua",
+      name: "Sistema de Trámite Documentario",
       category: "GovTech",
       accent: "#d6a95f",
-      repository: "https://github.com/Jermy061/sgd-bagua",
+      repository: "https://github.com/Jermy061/sigetram-bagua",
       technologies: ["Next.js", "TypeScript", "Tailwind", "PostgreSQL", "Prisma", "Neon", "Auth.js"],
       description: {
         es: "Digitalización y trazabilidad de trámites municipales para organizar el flujo documental y administrativo.",
@@ -205,11 +205,11 @@ window.PORTFOLIO_DATA = {
         de: "Dreiköpfiges Projekt; Beiträge zu Funktionen, Sicherheit und Administration."
       },
       features: {
-        es: ["Gestión de trámites", "Trazabilidad documental", "Seguridad y administración"],
-        en: ["Procedure management", "Document traceability", "Security and administration"],
-        pt: ["Gestão de procedimentos", "Rastreabilidade documental", "Segurança e administração"],
-        fr: ["Gestion des démarches", "Traçabilité documentaire", "Sécurité et administration"],
-        de: ["Vorgangsverwaltung", "Dokumentennachverfolgung", "Sicherheit und Administration"]
+        es: ["Mesa de partes virtual", "Derivación y control de plazos", "Indicadores y auditoría"],
+        en: ["Online front desk", "Routing and deadline control", "Indicators and audit log"],
+        pt: ["Protocolo virtual", "Encaminhamento e controle de prazos", "Indicadores e auditoria"],
+        fr: ["Guichet virtuel", "Transmission et suivi des délais", "Indicateurs et audit"],
+        de: ["Virtuelle Poststelle", "Weiterleitung und Fristenkontrolle", "Kennzahlen und Audit"]
       }
     },
     {
