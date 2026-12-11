@@ -276,13 +276,13 @@ window.PORTFOLIO_DATA = {
     {
       id: "restobar",
       name: "Restobar",
-      category: "SaaS · Collaboration",
+      category: "Hospitality",
       accent: "#b56d84",
-      repository: "https://github.com/TrzJhonDev/restobar-proyect",
-      technologies: ["TypeScript", "Node.js", "Express", "Prisma", "MySQL", "React", "Vite", "Tailwind", "Docker"],
-      description: { es: "Plataforma multi-tenant para restaurantes y bares, con separación por negocio y control de roles.", en: "Multi-tenant platform for restaurants and bars with business separation and role control.", pt: "Plataforma multi-tenant para restaurantes e bares, com separação por negócio e controle de funções.", fr: "Plateforme multi-tenant pour restaurants et bars, avec séparation des établissements et contrôle des rôles.", de: "Mandantenfähige Plattform für Restaurants und Bars mit Geschäftstrennung und Rollensteuerung." },
-      context: { es: "Colaboración desarrollada por un equipo de cuatro integrantes.", en: "Collaboration developed by a four-person team.", pt: "Colaboração desenvolvida por uma equipe de quatro pessoas.", fr: "Collaboration développée par une équipe de quatre personnes.", de: "Zusammenarbeit in einem vierköpfigen Team." },
-      features: { es: ["Arquitectura multi-tenant", "Roles por negocio", "Frontend y backend desacoplados"], en: ["Multi-tenant architecture", "Business roles", "Decoupled frontend and backend"], pt: ["Arquitetura multi-tenant", "Funções por negócio", "Frontend e backend desacoplados"], fr: ["Architecture multi-tenant", "Rôles par établissement", "Frontend et backend découplés"], de: ["Mandantenfähige Architektur", "Geschäftsbezogene Rollen", "Entkoppeltes Frontend und Backend"] }
+      repository: "https://github.com/Jermy061/restobar-proyect",
+      technologies: ["TypeScript", "Node.js", "Express", "Prisma", "PostgreSQL", "Neon", "React", "Vite", "Tailwind", "Cloudflare R2"],
+      description: { es: "Sistema para restobares: pedidos en salón y web, cocina en vivo, mesas, reservas, caja, inventario y carta digital.", en: "System for restobars: dine-in and web orders, live kitchen, tables, bookings, till, inventory and digital menu.", pt: "Sistema para restobares: pedidos no salão e pela web, cozinha ao vivo, mesas, reservas, caixa, estoque e cardápio digital.", fr: "Système pour restobars : commandes en salle et en ligne, cuisine en direct, tables, réservations, caisse, stocks et carte numérique.", de: "System für Restobars: Bestellungen im Lokal und online, Live-Küche, Tische, Reservierungen, Kasse, Lager und digitale Speisekarte." },
+      context: { es: "Empezó como proyecto en equipo; esta versión la reorganicé y mejoré: un solo local, PostgreSQL y web pública en cinco idiomas.", en: "It started as a team project; I reorganized and improved this version: a single venue, PostgreSQL and a public website in five languages.", pt: "Começou como projeto em equipe; reorganizei e melhorei esta versão: um único local, PostgreSQL e site público em cinco idiomas.", fr: "Né d'un projet d'équipe ; j'ai réorganisé et amélioré cette version : un seul établissement, PostgreSQL et un site public en cinq langues.", de: "Begann als Teamprojekt; diese Version habe ich neu strukturiert und verbessert: ein Standort, PostgreSQL und eine öffentliche Website in fünf Sprachen." },
+      features: { es: ["Pedidos en salón y web", "Cocina en vivo y caja", "Carta digital en 5 idiomas"], en: ["Dine-in and web orders", "Live kitchen and till", "Digital menu in 5 languages"], pt: ["Pedidos no salão e pela web", "Cozinha ao vivo e caixa", "Cardápio digital em 5 idiomas"], fr: ["Commandes en salle et en ligne", "Cuisine en direct et caisse", "Carte numérique en 5 langues"], de: ["Bestellungen im Lokal und online", "Live-Küche und Kasse", "Digitale Speisekarte in 5 Sprachen"] }
     }
   ]
 };
