@@ -107,6 +107,26 @@ window.PORTFOLIO_DEMOS = {
     }
   },
   'levanto-tur': { url: '', image: '', video: '', instructions: { es: '', en: '' } },
+  'levanto-pwa': {
+    url: 'https://levanto-pwa-demo-jscs.vercel.app',
+    image: 'assets/demos/levanto-pwa-poster.jpg',
+    video: 'assets/demos/levanto-pwa-demo.webm',
+    chapters: [
+      { t: 0, group: 'public', title: { es: 'Inicio', en: 'Home', pt: 'Início', fr: 'Accueil', de: 'Start' }, caption: { es: 'Portada del destino con video aéreo de Levanto', en: 'Destination home page with aerial video of Levanto', pt: 'Página inicial do destino com vídeo aéreo de Levanto', fr: 'Accueil de la destination avec vidéo aérienne de Levanto', de: 'Startseite des Reiseziels mit Luftaufnahmen von Levanto' } },
+      { t: 12.3, group: 'public', title: { es: 'Atractivos', en: 'Attractions', pt: 'Atrativos', fr: 'Sites', de: 'Sehenswürdigkeiten' }, caption: { es: 'Ficha de Yálape con galería, horarios, dificultad y costo', en: 'Yálape page with gallery, hours, difficulty and cost', pt: 'Ficha de Yálape com galeria, horários, dificuldade e custo', fr: 'Fiche de Yálape avec galerie, horaires, difficulté et tarif', de: 'Seite von Yálape mit Galerie, Öffnungszeiten, Schwierigkeit und Eintritt' } },
+      { t: 19.2, group: 'public', title: { es: 'Servicios locales', en: 'Local services', pt: 'Serviços locais', fr: 'Services locaux', de: 'Lokale Angebote' }, caption: { es: 'Dónde comer, dormir, guías, artesanía y transporte', en: 'Where to eat and stay, guides, crafts and transport', pt: 'Onde comer e dormir, guias, artesanato e transporte', fr: 'Où manger et dormir, guides, artisanat et transport', de: 'Essen, Übernachten, Guides, Kunsthandwerk und Transport' } },
+      { t: 24.2, group: 'public', title: { es: 'Ficha del negocio', en: 'Business page', pt: 'Ficha do negócio', fr: 'Fiche du commerce', de: 'Betriebsseite' }, caption: { es: 'Oferta, precios, valoraciones y contacto por WhatsApp', en: 'Offer, prices, ratings and WhatsApp contact', pt: 'Oferta, preços, avaliações e contato por WhatsApp', fr: 'Offre, prix, avis et contact WhatsApp', de: 'Angebot, Preise, Bewertungen und Kontakt per WhatsApp' } },
+      { t: 30.1, group: 'public', title: { es: 'Planes listos', en: 'Ready-made plans', pt: 'Planos prontos', fr: 'Plans prêts', de: 'Fertige Pläne' }, caption: { es: 'Planes de la municipalidad y de otros viajeros', en: 'Plans from the municipality and other travelers', pt: 'Planos da prefeitura e de outros viajantes', fr: 'Plans de la municipalité et d’autres voyageurs', de: 'Pläne der Gemeinde und anderer Reisender' } },
+      { t: 36.2, group: 'public', title: { es: 'Itinerario', en: 'Itinerary', pt: 'Roteiro', fr: 'Itinéraire', de: 'Reiseplan' }, caption: { es: 'Plan hora por hora con traslados, colectivos y presupuesto, calculado en el teléfono', en: 'Hour-by-hour plan with transfers, buses and budget, computed on the phone', pt: 'Plano hora a hora com deslocamentos, vans e orçamento, calculado no celular', fr: 'Plan heure par heure avec trajets, minibus et budget, calculé sur le téléphone', de: 'Stundenplan mit Wegen, Sammeltaxis und Budget, direkt am Handy berechnet' } },
+      { t: 46.5, group: 'public', title: { es: 'Mapa', en: 'Map', pt: 'Mapa', fr: 'Carte', de: 'Karte' }, caption: { es: 'Mapa del circuito con atractivos, servicios y senderos', en: 'Circuit map with attractions, services and trails', pt: 'Mapa do circuito com atrativos, serviços e trilhas', fr: 'Carte du circuit avec sites, services et sentiers', de: 'Karte der Route mit Sehenswürdigkeiten, Angeboten und Wegen' } },
+      { t: 50, group: 'public', title: { es: 'Historia', en: 'History', pt: 'História', fr: 'Histoire', de: 'Geschichte' }, caption: { es: 'Relato de Levanto: la montaña, la piedra y el Qhapaq Ñan', en: 'The story of Levanto: the mountain, the stone and the Qhapaq Ñan', pt: 'A história de Levanto: a montanha, a pedra e o Qhapaq Ñan', fr: 'Le récit de Levanto : la montagne, la pierre et le Qhapaq Ñan', de: 'Die Geschichte von Levanto: Berg, Stein und Qhapaq Ñan' } },
+      { t: 57.2, group: 'public', title: { es: 'Asistente', en: 'Assistant', pt: 'Assistente', fr: 'Assistant', de: 'Assistent' }, caption: { es: 'Preguntas frecuentes y un asistente que responde sin conexión', en: 'FAQ and an assistant that answers offline', pt: 'Perguntas frequentes e um assistente que responde sem conexão', fr: 'FAQ et un assistant qui répond hors ligne', de: 'Häufige Fragen und ein Assistent, der offline antwortet' } }
+    ],
+    instructions: {
+      es: 'Es la parte pública de la app, la que usa el visitante. Recorre los atractivos y los servicios, arma tu viaje en «Arma tu viaje» (personalizado, recomendado o un plan listo) y míralo hora por hora en «Mi plan». También puedes calificar, comentar y preguntar al asistente. Los prestadores y las reseñas son de ejemplo y todo se reinicia cada hora.',
+      en: 'This is the public side of the app, the one visitors use. Browse the attractions and services, build your trip under “Arma tu viaje” (custom, recommended or a ready-made plan) and see it hour by hour in “Mi plan”. You can also rate, comment and ask the assistant. Businesses and reviews are examples, and everything resets every hour.'
+    }
+  },
   restobar: {
     url: 'https://restobar-demo-jscs.vercel.app',
     image: 'assets/demos/restobar-poster.jpg',

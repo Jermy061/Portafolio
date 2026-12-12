@@ -274,6 +274,17 @@ window.PORTFOLIO_DATA = {
       features: { es: ["Circuito turístico", "Información del destino", "Experiencia digital"], en: ["Tourism circuit", "Destination information", "Digital experience"], pt: ["Circuito turístico", "Informações do destino", "Experiência digital"], fr: ["Circuit touristique", "Informations sur la destination", "Expérience numérique"], de: ["Touristische Route", "Reisezielinformationen", "Digitales Erlebnis"] }
     },
     {
+      id: "levanto-pwa",
+      name: "Levanto PWA",
+      category: "Tourism",
+      accent: "#4f8a6b",
+      repository: "https://github.com/Jermy061/pwa",
+      technologies: ["TypeScript", "React", "Vite", "Tailwind", "PWA", "Leaflet", "Node.js", "Express", "Prisma", "PostgreSQL", "Neon"],
+      description: { es: "Aplicación web progresiva para el circuito turístico de Levanto: el visitante arma su itinerario en el teléfono, lo descarga y lo sigue sin señal.", en: "Progressive web app for the Levanto tourist circuit: visitors build their itinerary on the phone, download it and follow it offline.", pt: "Aplicativo web progressivo para o circuito turístico de Levanto: o visitante monta o roteiro no celular, baixa e segue sem sinal.", fr: "Application web progressive pour le circuit touristique de Levanto : le visiteur crée son itinéraire sur son téléphone, le télécharge et le suit hors ligne.", de: "Progressive Web-App für die Tourismusroute Levanto: Besucher planen ihre Route am Handy, laden sie herunter und folgen ihr ohne Netz." },
+      context: { es: "Proyecto de tesis para la municipalidad: el planificador de itinerarios corre en el propio teléfono, pensado para una zona de montaña con poca señal.", en: "Thesis project for the municipality: the itinerary planner runs on the phone itself, built for a mountain area with poor coverage.", pt: "Projeto de tese para a prefeitura: o planejador de roteiros roda no próprio celular, pensado para uma região de montanha com pouco sinal.", fr: "Projet de mémoire pour la municipalité : le planificateur d'itinéraires fonctionne sur le téléphone, conçu pour une zone de montagne mal couverte.", de: "Abschlussprojekt für die Gemeinde: Der Routenplaner läuft direkt auf dem Handy, gedacht für ein Berggebiet mit schwachem Empfang." },
+      features: { es: ["Itinerarios calculados en el teléfono", "Uso sin conexión", "Mapa, historia y asistente"], en: ["Itineraries computed on the phone", "Works offline", "Map, history and assistant"], pt: ["Roteiros calculados no celular", "Uso sem conexão", "Mapa, história e assistente"], fr: ["Itinéraires calculés sur le téléphone", "Fonctionne hors ligne", "Carte, histoire et assistant"], de: ["Routen direkt am Handy berechnet", "Funktioniert offline", "Karte, Geschichte und Assistent"] }
+    },
+    {
       id: "restobar",
       name: "Restobar",
       category: "Hospitality",
