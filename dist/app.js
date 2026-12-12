@@ -1,5 +1,8 @@
 (() => {
   const data = window.PORTFOLIO_DATA;
+  // Cantidad de proyectos: se calcula de la lista, no se escribe a mano.
+  const totalProyectos = String(data.projects.length).padStart(2, '0');
+  document.querySelectorAll('.hero-meta li:has([data-i18n="hero.metaProjects"]) strong, .head-badge').forEach((el) => { el.textContent = totalProyectos; });
   const supportedLanguages = Object.keys(data.translations);
   const languageSelect = document.querySelector('#language-select');
   const themeToggle = document.querySelector('#theme-toggle');
@@ -166,7 +169,7 @@
 
   const demoAction = (demo) => demo.url
     ? `<a class="demo-button" href="${escapeHtml(demo.url)}" target="_blank" rel="noopener noreferrer">${demoLabels().try}</a>`
-    : `<button class="demo-button" type="button" disabled>${demoLabels().soon}</button>`;
+    : '';
 
   const createProjectCard = (project, index) => {
     const demo = demoConfig(project);
@@ -183,12 +186,12 @@
             <div class="preview-chart"><i></i><i></i><i></i><i></i><i></i></div>
             <span class="preview-cursor"></span>
             <span class="preview-progress"></span>
-          </div><span class="demo-preview-note">${demoLabels().preview}</span>`}
+          </div>`}
         </div>
         <div class="project-body">
           <div class="project-topline"><span>${project.category}</span></div>
           <h3>${project.name}</h3>
-          <span class="demo-status ${demo.url ? 'is-live' : ''}">${demo.url ? demoLabels().live : demoLabels().soon}</span>
+          ${demo.url ? `<span class="demo-status is-live">${demoLabels().live}</span>` : ''}
           <p>${description}</p>
           <div class="project-actions">${demoAction(demo)}
           <button class="project-link" type="button" data-open-project="${project.id}">
