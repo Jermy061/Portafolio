@@ -3,6 +3,10 @@
   // Cantidad de proyectos: se calcula de la lista, no se escribe a mano.
   const totalProyectos = String(data.projects.length).padStart(2, '0');
   document.querySelectorAll('.hero-meta li:has([data-i18n="hero.metaProjects"]) strong, .head-badge').forEach((el) => { el.textContent = totalProyectos; });
+  // Sistemas y demos de «Más de mí»: también salen de los datos.
+  const totalDemos = data.projects.filter((project) => /^https:\/\//.test(window.PORTFOLIO_DEMOS?.[project.id]?.url || '')).length;
+  document.querySelector('#fact-systems')?.replaceChildren(String(data.projects.length));
+  document.querySelector('#fact-demos')?.replaceChildren(String(totalDemos));
   const supportedLanguages = Object.keys(data.translations);
   const languageSelect = document.querySelector('#language-select');
   const themeToggle = document.querySelector('#theme-toggle');
