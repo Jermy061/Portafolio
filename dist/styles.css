@@ -71,6 +71,11 @@ body {
   overflow-x: hidden;
 }
 body.dialog-open { overflow: hidden; }
+
+/* Barras de desplazamiento ocultas en toda la página: se sigue desplazando con la rueda,
+   el touch y el teclado. */
+html, body, * { scrollbar-width: none; -ms-overflow-style: none; }
+html::-webkit-scrollbar, body::-webkit-scrollbar, *::-webkit-scrollbar { display: none; width: 0; height: 0; }
 button, select, input, textarea { font: inherit; }
 button, a { -webkit-tap-highlight-color: transparent; }
 a { color: inherit; text-decoration: none; }
