@@ -216,6 +216,23 @@ window.PORTFOLIO_DEMOS = {
       es: 'Mira la tienda y entra al panel con «Acceso directo al panel» en /ingresar. Registra una venta, abre la caja o ajusta el stock. Es una maqueta: los datos son inventados y se guardan solo en tu navegador; en Configuración puedes volver a los datos de ejemplo. La marca de la demo es ficticia.',
       en: 'Browse the shop and enter the panel with “Acceso directo al panel” at /ingresar. Record a sale, open the till or adjust stock. It is a mock-up: the data is made up and stays in your browser; Settings lets you reset it. The demo brand is fictitious.'
     }
+  },
+  spa: {
+    url: 'https://spa-demo-jscs.vercel.app',
+    image: 'assets/demos/spa-poster.jpg',
+    video: 'assets/demos/spa-demo.webm',
+    chapters: [
+      { t: 0, group: 'public', title: { es: 'Web del spa', en: 'Spa website', pt: 'Site do spa', fr: 'Site du spa', de: 'Spa-Website' }, caption: { es: 'Servicios, experiencia y contacto en la web pública', en: 'Services, experience and contact on the public website', pt: 'Serviços, experiência e contato no site público', fr: 'Soins, expérience et contact sur le site public', de: 'Leistungen, Erlebnis und Kontakt auf der Website' } },
+      { t: 12.5, group: 'public', title: { es: 'Reserva web', en: 'Online booking', pt: 'Reserva online', fr: 'Réservation en ligne', de: 'Online-Buchung' }, caption: { es: 'Servicio, día, hora preferida y datos de contacto', en: 'Service, day, preferred time and contact details', pt: 'Serviço, dia, horário preferido e dados de contato', fr: 'Soin, jour, heure préférée et coordonnées', de: 'Leistung, Tag, Wunschzeit und Kontaktdaten' } },
+      { t: 23.7, group: 'public', title: { es: 'Reserva enviada', en: 'Booking sent', pt: 'Reserva enviada', fr: 'Réservation envoyée', de: 'Buchung gesendet' }, caption: { es: 'Confirmación con el resumen de la solicitud', en: 'Confirmation with the request summary', pt: 'Confirmação com o resumo da solicitação', fr: 'Confirmation avec le résumé de la demande', de: 'Bestätigung mit Zusammenfassung der Anfrage' } },
+      { t: 26.7, group: 'panel', title: { es: 'Acceso por cargo', en: 'Role sign-in', pt: 'Acesso por cargo', fr: 'Accès par rôle', de: 'Rollen-Login' }, caption: { es: 'Entra con un clic: administración, recepción o terapeuta', en: 'One-click sign-in: administration, front desk or therapist', pt: 'Entre com um clique: administração, recepção ou terapeuta', fr: 'Connexion en un clic : administration, accueil ou praticienne', de: 'Login mit einem Klick: Verwaltung, Empfang oder Therapeutin' } },
+      { t: 29.8, group: 'panel', title: { es: 'Reservas web', en: 'Web bookings', pt: 'Reservas online', fr: 'Réservations web', de: 'Web-Buchungen' }, caption: { es: 'Las solicitudes por confirmar, ordenadas por día y hora', en: 'Requests to confirm, sorted by day and time', pt: 'Solicitações a confirmar, ordenadas por dia e horário', fr: 'Demandes à confirmer, triées par jour et heure', de: 'Zu bestätigende Anfragen nach Tag und Uhrzeit' } },
+      { t: 37.2, group: 'panel', title: { es: 'Configuración', en: 'Settings', pt: 'Configuração', fr: 'Réglages', de: 'Einstellungen' }, caption: { es: 'Intervalos de agenda, límites de la web y uso de cabina por servicio', en: 'Schedule intervals, website limits and room use per service', pt: 'Intervalos da agenda, limites do site e uso de cabine por serviço', fr: 'Intervalles d\'agenda, limites du site et usage des cabines par soin', de: 'Terminraster, Website-Limits und Kabinennutzung je Leistung' } },
+    ],
+    instructions: {
+      es: 'Explora la web pública y envía una reserva desde /reservar. Para el panel, entra a /ingresar y elige un cargo con un clic: Administración, Recepción o Terapeuta. Verás la reserva que enviaste en «Reservas web». Los datos son ficticios y se reinician cada hora.',
+      en: 'Explore the public website and send a booking from /reservar. For the panel, go to /ingresar and pick a role with one click: Administration, Front desk or Therapist. The booking you sent appears under “Reservas web”. All data is fictitious and resets every hour.'
+    }
   }
 };
 
